@@ -1,95 +1,60 @@
 export default function Hero() {
   return (
-    <section className="hero">
-      <div className="hero-content">
-        <div className="availability">
-          <span className="status-dot"></span>
-          Available for opportunities
-        </div>
-
-        <p className="eyebrow">HELLO, I'M A SOFTWARE DEVELOPER</p>
-
-        <h1>
-          Building digital
-          <br />
-          products that
-          <br />
-          <span>solve real problems.</span>
+    <section className="hero-clean" id="home">
+      <div className="hero-clean-inner">
+        <h1 className="hero-role-headline">
+          WEB &amp; MOBILE DEVELOPER <span className="role-separator">•</span>{" "}
+          <span className="hero-gradient-text">QUALITY ASSURANCE</span>
         </h1>
 
-        <p className="hero-description">
-          I develop web and mobile applications using Flutter, Python and modern
-          backend technologies. I enjoy turning practical ideas into useful
-          digital solutions.
+        <p className="hero-tagline">
+          Building reliable software that solves real-world problems.
         </p>
-      </div>
 
-      <div className="hero-actions">
-        <a href="#projects" className="primary-button">
-          Explore My Work ↗
-        </a>
+        <p className="hero-description">
+          I focus on understanding the{" "}
+          <span className="highlight">actual problem first</span> and finding
+          the simplest, most reliable way to solve it—whether that means
+          building <span className="highlight">web or mobile apps</span> with{" "}
+          <span className="highlight">Flutter, React, Next.js</span>, and{" "}
+          <span className="highlight">Django</span>, or choosing{" "}
+          <span className="highlight">whatever tool fits the job best</span>. I
+          also enjoy <span className="highlight">Quality Assurance</span>,
+          testing APIs and edge cases to make sure the final solution actually
+          holds up in real use.
+        </p>
 
-        <a href="#contact" className="secondary-button">
-          Get In Touch
-        </a>
+        <div className="hero-clean-actions">
+          <a
+            href="/resume.pdf"
+            download="Abishek-Mandal-CV.pdf"
+            className="hero-cv-button"
+          >
+            Download CV ↓
+          </a>
+
+          <a
+            href="https://github.com/abishekkrmandal7749-hash"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub ↗
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/abishek-mandal-817240374/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn ↗
+          </a>
+        </div>
 
         <div className="hero-location">
-          Based in Nepal · Open to international opportunities
+          <span>📍 Lalitpur, Nepal</span>
+          <span className="location-divider">•</span>
+          <strong>Open to Work (Nepal, UAE &amp; Remote)</strong>
         </div>
-      </div>
-
-      <div className="hero-card">
-        <div className="card-top">
-          <span>DEVELOPER PROFILE</span>
-          <span className="card-indicator">●</span>
-        </div>
-
-        <div className="code-window">
-          <p>
-            <span className="code-purple">const</span> developer = {"{"}
-          </p>
-          <p className="indent">
-            name: <span className="code-green">"Your Name"</span>,
-          </p>
-          <p className="indent">
-            role: <span className="code-green">"Full-Stack Developer"</span>,
-          </p>
-          <p className="indent">
-            frontend: <span className="code-green">"Flutter"</span>,
-          </p>
-          <p className="indent">
-            backend: <span className="code-green">"Django"</span>,
-          </p>
-          <p className="indent">
-            language: <span className="code-green">"Python"</span>,
-          </p>
-          <p className="indent">
-            passion: <span className="code-green">"Problem Solving"</span>
-          </p>
-          <p>{"};"}</p>
-        </div>
-
-        <div className="card-footer">
-          <span>BUILDING WITH PURPOSE</span>
-          <span>01 / 04</span>
-        </div>
-      </div>
-      <div className="social-links">
-        <a
-          href="https://github.com/YOUR_USERNAME"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub ↗
-        </a>
-
-        <a
-          href="https://www.linkedin.com/in/abishek-mandal-817240374/"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          LinkedIn ↗
-        </a>
       </div>
     </section>
   );

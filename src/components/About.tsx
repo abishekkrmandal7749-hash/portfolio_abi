@@ -1,24 +1,15 @@
 export default function About() {
   return (
     <section className="content-section" id="about">
-      <p className="eyebrow">03 — ABOUT ME</p>
-
-      <h2>
-        Turning ideas into useful digital products.
-      </h2>
-
+      <p className="eyebrow">02 — ABOUT ME</p>
+      <h2>A problem-solver who cares about how software actually runs.</h2>
       <p className="section-description">
-        I am a software developer with an IT background,
-        interested in building practical web and mobile
-        applications. I enjoy solving problems, learning
-        modern technologies and creating solutions that
-        provide real value to users.
-      </p>
-
-      <p className="section-description">
-        My technical interests include application
-        development, backend systems, APIs, databases
-        and IoT-based solutions.Also  i am good at assuring the quality of software uisng both manual and automatic testing.
+        I’m an Information Technology graduate from Cosmos College of Management
+        and Technology (Pokhara University) who enjoys solving real-world
+        bottlenecks—from local business apps to hardware-to-web IoT systems. For
+        me, writing code and testing it go hand in hand: I combine feature
+        development with both manual and automated testing to catch edge cases
+        early and deliver software that holds up reliably in daily use.
       </p>
     </section>
   );

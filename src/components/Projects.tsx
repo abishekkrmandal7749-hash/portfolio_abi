@@ -1,4 +1,3 @@
-
 import ProjectCard from "./ProjectCard";
 import { projects } from "@/data/projects";
 
@@ -7,17 +6,15 @@ export default function Projects() {
     <section className="projects-section" id="projects">
       <div className="projects-heading">
         <div>
-          <p className="eyebrow">02 — SELECTED WORK</p>
+          <p className="eyebrow">03 — SELECTED WORK</p>
           <h2>Projects that solve real problems.</h2>
           <p className="projects-subtitle">
-            A collection of applications and solutions
-            I've worked on or explored.
+            A collection of applications and solutions I've worked on or
+            explored.
           </p>
         </div>
 
-        <span className="project-count">
-          0{projects.length} PROJECTS
-        </span>
+        <span className="project-count">0{projects.length} PROJECTS</span>
       </div>
 
       <div className="projects-grid">
